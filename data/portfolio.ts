@@ -29,7 +29,7 @@ export const PROFILE = {
   socials: [
     {
       label: 'Resume',
-      href: 'https://drive.google.com/file/d/1PnC24XwI5SfekVOaSOJ349yC2RQSmPcC/view?usp=sharing',
+      href: 'https://drive.google.com/file/d/1_HxILBeOmVDo1Pes4JagQH_oP_mGRaB1/view?usp=sharing',
       icon: 'resume'
     },
     {
